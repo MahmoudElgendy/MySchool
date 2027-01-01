@@ -1,0 +1,6 @@
+@StudentService.Controller_HostAddress = http://localhost:5194
+
+GET {{StudentService.Controller_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
